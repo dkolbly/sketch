@@ -115,53 +115,61 @@ module Observable(w=32mm, h=12mm, label="",
 
 /// A group of observables owned by a state node: a large dashed, lightly
 /// filled region with a title tab, meant to sit behind what it contains.
+/// As a decoration of a group, the editor fits w and h to the group's members;
+/// pad is the margin drawn around rect(0, 0, w, h).
 /// @component
+/// @decor enclose
 /// @choices sloppiness none casual sketch xkcd
 /// @basic label
-module Domain(w=90mm, h=60mm, label="domain",
+/// @basic pad
+module Domain(w=90mm, h=60mm, label="domain", pad=0mm,
              stroke: style.Stroke = style.Stroke(color="black", width=0.5mm, style="dashed"),
              fill: style.Fill = style.Fill(color="#eef4fa", style="solid"),
              sloppiness: types.String = "none",
              font: style.Font = style.Font(family="CMU Typewriter Text", size=3.5mm, weight=400,
                                            style="normal", line_spacing=1.2, letter_spacing=0),
              para: style.Paragraph = style.Paragraph(align="center", valign="middle")) {
-  r = fmin(3mm, fmin(w, h) * 0.2);
-  box = text.TypesetBox(label == "" ? "x" : label) { style.UseFont(font); };
-  tw = fmin(w * 0.8, path.Width(box) * 1mm + font.size * 2);
-  th = font.size * 2;
-  // the frame is square at the top-left, where the tab sits
-  path.Path() {
-    style.Brush(fill, sloppiness);
-    TabFrame(w, h, r);
-  }
-  if (label != "") {
+  W = w + 2*pad;
+  H = h + 2*pad;
+  path.Translate(0mm - pad, 0mm - pad) {
+    r = fmin(3mm, fmin(W, H) * 0.2);
+    box = text.TypesetBox(label == "" ? "x" : label) { style.UseFont(font); };
+    tw = fmin(W * 0.8, path.Width(box) * 1mm + font.size * 2);
+    th = font.size * 2;
+    // the frame is square at the top-left, where the tab sits
     path.Path() {
-      path.Fill(path.BlendColor(fill.color, "#6a9bd0", 0.3), sloppiness=sloppiness);
-      path.MoveTo(0, 0);
-      path.LineTo(tw, 0);
-      path.LineTo(tw, th - r);
-      path.ArcTo(tw - r, th, radius=r, negative=true);
-      path.LineTo(0, th);
-      path.Close();
+      style.Brush(fill, sloppiness);
+      TabFrame(W, H, r);
     }
-  }
-  path.Path() {
-    style.Pen(stroke, sloppiness);
-    TabFrame(w, h, r);
-  }
-  if (label != "") {
-    // the tab's inner edge, solid; its top and left edges are the frame's
+    if (label != "") {
+      path.Path() {
+        path.Fill(path.BlendColor(fill.color, "#6a9bd0", 0.3), sloppiness=sloppiness);
+        path.MoveTo(0, 0);
+        path.LineTo(tw, 0);
+        path.LineTo(tw, th - r);
+        path.ArcTo(tw - r, th, radius=r, negative=true);
+        path.LineTo(0, th);
+        path.Close();
+      }
+    }
     path.Path() {
-      path.Stroke(stroke.color, stroke.width, sloppiness=sloppiness);
-      path.MoveTo(tw, 0);
-      path.LineTo(tw, th - r);
-      path.ArcTo(tw - r, th, radius=r, negative=true);
-      path.LineTo(0, th);
+      style.Pen(stroke, sloppiness);
+      TabFrame(W, H, r);
     }
-    v2.Label(label, 0mm, tw, 0mm, th, font, stroke, para);
+    if (label != "") {
+      // the tab's inner edge, solid; its top and left edges are the frame's
+      path.Path() {
+        path.Stroke(stroke.color, stroke.width, sloppiness=sloppiness);
+        path.MoveTo(tw, 0);
+        path.LineTo(tw, th - r);
+        path.ArcTo(tw - r, th, radius=r, negative=true);
+        path.LineTo(0, th);
+      }
+      v2.Label(label, 0mm, tw, 0mm, th, font, stroke, para);
+    }
+    path.ConnectionSurface() {
+      TabFrame(W, H, r);
+    }
+    Anchors(W, H);
   }
-  path.ConnectionSurface() {
-    TabFrame(w, h, r);
-  }
-  Anchors(w, h);
 }

@@ -49,4 +49,8 @@ fi
 git tag -a "v$new" -m "${msg:-v$new}"
 
 echo "released v$new (latest tag was v$latest); not pushed"
-echo "push with: git push && git push origin v$new"
+echo "push with:"
+echo
+echo "git push && git push origin v$new"
+echo
+

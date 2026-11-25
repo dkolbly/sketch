@@ -13,6 +13,7 @@ Package path: `github.com/dkolbly/sketch/flowchart`.
 | `Document` | 40mm x 18mm | |
 | `Junction` | 10mm x 10mm | `label="A"` |
 | `Flow` | connector | `start`, `end="arrow"`, `route="elbow"`, `startDir`, `endDir`, `strokeStyle` (`solid`, `dashed`, `dotted`) |
+| `Bracket` | connector, exactly two points | `gap`, `depth`, `radius`, `tipRadius`, `side` (`left`, `right`), `label` (stays horizontal), `stroke`, `font`; anchors `start`, `end`, `mid` |
 
 Symbols are resizable (`w`, `h`) and share the builtin `shapes.Rect` fields:
 `fill`, `color`, `width`, `label`, `font`, `fontSize`, `fillStyle`,
