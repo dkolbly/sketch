@@ -19,83 +19,34 @@ module EKS(size=20mm, label="EKS", color="#c8511b") {
     path.MoveTo(0, 0); path.LineTo(size, 0); path.LineTo(size, size); path.LineTo(0, size); path.Close();
   }
 
-  path.Path() {
-    path.Fill("#ffffff");
-    path.MoveTo(46.84*k, 32.2*k);
-    path.LineTo(40.01*k, 40.12*k);
-    path.LineTo(47.44*k, 48.78*k);
-    path.LineTo(44.67*k, 48.78*k);
-    path.LineTo(38*k, 41*k);
-    path.LineTo(38*k, 49*k);
-    path.LineTo(36*k, 49*k);
-    path.LineTo(36*k, 32*k);
-    path.LineTo(38*k, 32*k);
-    path.LineTo(38*k, 39*k);
-    path.LineTo(44.18*k, 32.2*k);
-    path.LineTo(46.84*k, 32.2*k);
-    path.Close();
-    path.MoveTo(64*k, 48.23*k);
-    path.LineTo(56*k, 43.43*k);
-    path.LineTo(56*k, 32*k);
-    path.CurveTo(56*k, 31.64*k, 55.81*k, 31.32*k, 55.5*k, 31.14*k);
-    path.LineTo(44*k, 24.43*k);
-    path.LineTo(44*k, 14.75*k);
-    path.LineTo(64*k, 26.57*k);
-    path.LineTo(64*k, 48.23*k);
-    path.Close();
-    path.MoveTo(65.51*k, 25.14*k);
-    path.LineTo(43.51*k, 12.14*k);
-    path.CurveTo(43.2*k, 11.96*k, 42.82*k, 11.95*k, 42.5*k, 12.13*k);
-    path.CurveTo(42.19*k, 12.31*k, 42*k, 12.64*k, 42*k, 13*k);
-    path.LineTo(42*k, 25*k);
-    path.CurveTo(42*k, 25.36*k, 42.19*k, 25.68*k, 42.5*k, 25.86*k);
-    path.LineTo(54*k, 32.57*k);
-    path.LineTo(54*k, 44*k);
-    path.CurveTo(54*k, 44.35*k, 54.19*k, 44.68*k, 54.49*k, 44.86*k);
-    path.LineTo(64.49*k, 50.86*k);
-    path.CurveTo(64.64*k, 50.95*k, 64.82*k, 51*k, 65*k, 51*k);
-    path.CurveTo(65.17*k, 51*k, 65.34*k, 50.96*k, 65.49*k, 50.87*k);
-    path.CurveTo(65.81*k, 50.69*k, 66*k, 50.36*k, 66*k, 50*k);
-    path.LineTo(66*k, 26*k);
-    path.CurveTo(66*k, 25.65*k, 65.81*k, 25.32*k, 65.51*k, 25.14*k);
-    path.Close();
-    path.MoveTo(40.45*k, 66.86*k);
-    path.LineTo(17*k, 54.4*k);
-    path.LineTo(17*k, 26.57*k);
-    path.LineTo(37*k, 14.75*k);
-    path.LineTo(37*k, 24.45*k);
-    path.LineTo(26.46*k, 31.16*k);
-    path.CurveTo(26.18*k, 31.34*k, 26*k, 31.66*k, 26*k, 32*k);
-    path.LineTo(26*k, 49*k);
-    path.CurveTo(26*k, 49.37*k, 26.21*k, 49.72*k, 26.54*k, 49.89*k);
-    path.LineTo(39.99*k, 56.89*k);
-    path.CurveTo(40.28*k, 57.04*k, 40.62*k, 57.04*k, 40.91*k, 56.89*k);
-    path.LineTo(53.96*k, 50.14*k);
-    path.LineTo(62*k, 54.96*k);
-    path.LineTo(40.45*k, 66.86*k);
-    path.Close();
-    path.MoveTo(64.52*k, 54.14*k);
-    path.LineTo(54.52*k, 48.14*k);
-    path.CurveTo(54.22*k, 47.96*k, 53.85*k, 47.95*k, 53.54*k, 48.11*k);
-    path.LineTo(40.45*k, 54.87*k);
-    path.LineTo(28*k, 48.39*k);
-    path.LineTo(28*k, 32.55*k);
-    path.LineTo(38.54*k, 25.84*k);
-    path.CurveTo(38.83*k, 25.66*k, 39*k, 25.34*k, 39*k, 25*k);
-    path.LineTo(39*k, 13*k);
-    path.CurveTo(39*k, 12.64*k, 38.81*k, 12.31*k, 38.5*k, 12.13*k);
-    path.CurveTo(38.18*k, 11.95*k, 37.8*k, 11.96*k, 37.49*k, 12.14*k);
-    path.LineTo(15.49*k, 25.14*k);
-    path.CurveTo(15.19*k, 25.32*k, 15*k, 25.65*k, 15*k, 26*k);
-    path.LineTo(15*k, 55*k);
-    path.CurveTo(15*k, 55.37*k, 15.2*k, 55.71*k, 15.53*k, 55.88*k);
-    path.LineTo(39.98*k, 68.88*k);
-    path.CurveTo(40.13*k, 68.96*k, 40.29*k, 69*k, 40.45*k, 69*k);
-    path.CurveTo(40.62*k, 69*k, 40.79*k, 68.96*k, 40.94*k, 68.88*k);
-    path.LineTo(64.48*k, 55.88*k);
-    path.CurveTo(64.8*k, 55.7*k, 64.99*k, 55.38*k, 65*k, 55.02*k);
-    path.CurveTo(65.01*k, 54.66*k, 64.82*k, 54.33*k, 64.52*k, 54.14*k);
-    path.Close();
+  // the glyph, in the art's own 80x80 units
+  path.Scale(k, k) {
+    path.Path() {
+      path.Fill("#ffffff");
+      path.SVG(`M46.84,32.2 L40.01,40.12 L47.44,48.78 L44.67,48.78 L38,41 L38,49 L36,49
+        L36,32 L38,32 L38,39 L44.18,32.2 L46.84,32.2 Z
+      M64,48.23 L56,43.43 L56,32 C56,31.64 55.81,31.32 55.5,31.14 L44,24.43
+        L44,14.75 L64,26.57 L64,48.23 Z
+      M65.51,25.14 L43.51,12.14 C43.2,11.96 42.82,11.95 42.5,12.13
+        C42.19,12.31 42,12.64 42,13 L42,25 C42,25.36 42.19,25.68 42.5,25.86
+        L54,32.57 L54,44 C54,44.35 54.19,44.68 54.49,44.86 L64.49,50.86
+        C64.64,50.95 64.82,51 65,51 C65.17,51 65.34,50.96 65.49,50.87
+        C65.81,50.69 66,50.36 66,50 L66,26 C66,25.65 65.81,25.32 65.51,25.14
+        Z
+      M40.45,66.86 L17,54.4 L17,26.57 L37,14.75 L37,24.45 L26.46,31.16
+        C26.18,31.34 26,31.66 26,32 L26,49 C26,49.37 26.21,49.72 26.54,49.89
+        L39.99,56.89 C40.28,57.04 40.62,57.04 40.91,56.89 L53.96,50.14
+        L62,54.96 L40.45,66.86 Z
+      M64.52,54.14 L54.52,48.14 C54.22,47.96 53.85,47.95 53.54,48.11
+        L40.45,54.87 L28,48.39 L28,32.55 L38.54,25.84
+        C38.83,25.66 39,25.34 39,25 L39,13 C39,12.64 38.81,12.31 38.5,12.13
+        C38.18,11.95 37.8,11.96 37.49,12.14 L15.49,25.14
+        C15.19,25.32 15,25.65 15,26 L15,55 C15,55.37 15.2,55.71 15.53,55.88
+        L39.98,68.88 C40.13,68.96 40.29,69 40.45,69
+        C40.62,69 40.79,68.96 40.94,68.88 L64.48,55.88
+        C64.8,55.7 64.99,55.38 65,55.02 C65.01,54.66 64.82,54.33 64.52,54.14
+        Z`);
+    }
   }
 
   path.Translate(size/2, size*1.06) {
